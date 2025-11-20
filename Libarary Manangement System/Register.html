@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button{
+            background-color: rgb(79, 205, 247);
+            color: black;
+            padding:20px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: medium;
+            font-weight: bold;
+        }
+
+        button:hover{
+            background-color: rgb(50, 50, 245);
+            color: white;
+        }
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: white;
+            text-align: center;
+            margin-top: 70px;
+        }
+        form{
+            margin: auto;
+            padding: 20px;
+            width: 400px;
+            background-color: white;
+        }
+        input,select,button{
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>New Registeration</h1>
+    <h2 style="color:rgb(23, 245, 245);">Have a peaceful time and Knowledge with Books </h2>
+
+    <form action="http://localhost:8080/books/register" method="post">
+        <label for="name">Enter your name:</label><br>
+        <input type="text" name="name"><br><br>
+
+        <label for="email">Enter your emailId:</label><br>
+        <input type="email" name="emailId"><br><br>
+
+        <label for="book">Choose a Book</label><br>
+        <select id="book" name="bookName">
+            <option value="To Kill a Mockingbird">To Kill a Mockingbird</option>
+            <option value="1984">1984</option>
+            <option value="The Alchemist">The Alchemist</option>
+        </select>
+        
+        <button type="submit">Submit</button>
+    </form>
+    <br><br>
+
+
+
+
+</body>
+</html>
